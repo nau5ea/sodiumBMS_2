@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0801d30b-834a-480d-ae3f-f719f2251f79")
+	(paper "A3")
+	(title_block
+		(title "3S Sodium-Ion BMS with USB-C PD Charging")
+		(rev "A")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
