@@ -1,0 +1,180 @@
+(footprint "L_CENKER_CKNR5040B"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.99")
+	(layer "F.Cu")
+	(descr "5.0x5.0x4.0 mm shielded inductor, pads per maker land pattern")
+	(tags "inductor")
+	(property "Reference" "REF**"
+		(at 0 -3.6 0)
+		(layer "F.SilkS")
+		(uuid "67ca5674-c37b-4dda-8324-91b88916d400")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_CENKER_CKNR5040B"
+		(at 0 3.6 0)
+		(layer "F.Fab")
+		(uuid "ebd739a0-8866-4197-91d7-d5294d2e9e71")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55fa057e-8694-4d79-a033-ae2a441faf8d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e32c3606-98ba-49d3-8389-285856cac745")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.7 -2.62)
+		(end 0.7 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ea0c8b0-42f7-4168-b2fe-8474c1b3cac8")
+	)
+	(fp_line
+		(start -0.7 2.62)
+		(end 0.7 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49084073-b8e9-4c33-8eee-a8de26d9f8e4")
+	)
+	(fp_line
+		(start -2.93 -2.85)
+		(end 2.93 -2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "36f5fe53-c42e-49d5-a718-0310f66b26ce")
+	)
+	(fp_line
+		(start -2.93 2.85)
+		(end -2.93 -2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e3beb862-be42-4a3f-8976-17b69cbae30b")
+	)
+	(fp_line
+		(start 2.93 -2.85)
+		(end 2.93 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b3a7c16f-03f6-4db1-ae0b-a6bfe4447781")
+	)
+	(fp_line
+		(start 2.93 2.85)
+		(end -2.93 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "49b345db-f098-4d36-a0d9-a499b68c8a47")
+	)
+	(fp_line
+		(start -2.5 -2.5)
+		(end 2.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "161fc9a3-f0a4-4239-816d-c8664aac2c7d")
+	)
+	(fp_line
+		(start -2.5 2.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cec15fdd-1e0e-4820-bf63-cc05e829926a")
+	)
+	(fp_line
+		(start 2.5 -2.5)
+		(end 2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b571d127-e0b0-4b81-a728-1f926a8e96bc")
+	)
+	(fp_line
+		(start 2.5 2.5)
+		(end -2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00d2484d-2f75-4c69-9376-c6874395aa05")
+	)
+	(pad "1" smd roundrect
+		(at -1.8 0)
+		(size 1.75 5.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "733827bb-3f34-4682-bfbf-2fb47c962226")
+	)
+	(pad "2" smd roundrect
+		(at 1.8 0)
+		(size 1.75 5.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "834a7b36-4ac2-4d1a-9fa0-2d29d14a25e0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FNR5040S.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

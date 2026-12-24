@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "bms_fp")(type "KiCad")(uri "${KIPRJMOD}/bms_fp.pretty")(options "")(descr "BMS project footprints"))
+)
